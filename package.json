@@ -1,0 +1,32 @@
+{
+  "name": "mcp-kanvia",
+  "version": "0.1.0",
+  "description": "Servidor MCP para administrar tableros y tarjetas de Kanvia",
+  "type": "module",
+  "private": true,
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "test": "pnpm test:offline",
+    "test:offline": "pnpm build && node --test tests/*.test.mjs",
+    "test:e2e": "pnpm build && node --test tests/e2e/*.test.mjs",
+    "lint": "eslint .",
+    "format": "prettier --write src tests eslint.config.js",
+    "format:check": "prettier --check src tests eslint.config.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "ajv": "^8.21.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.8",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.79.0"
+  }
+}
