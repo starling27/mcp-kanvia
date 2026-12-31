@@ -31,3 +31,7 @@
 | `guardar_estructura` | Agrega, edita (nombre, tipo, JIRA, significado) y reordena |
 | `archivar_estructura` | Archiva (con confirmación) o restaura tablero, etapa o carril |
 | `fijar_wip` | Límite WIP de una etapa |
+
+## Reglas de negocio
+
+El recurso `kanvia://reglas` entrega la skill `skills/kanvia-tableros`. `pnpm skill` la instala en los clientes de este equipo.

@@ -9,3 +9,4 @@
 | 0003 | [Tarjetas](0003-tarjetas/spec.md) | `implementada` | 2026-12-29 |
 | 0004 | [Tableros](0004-tableros/spec.md) | `implementada` | 2026-12-29 |
 | 0005 | [Tableros secundarios y nuevo movimiento](0005-kanvia-c083548/spec.md) | `implementada` | 2026-12-30 |
+| 0006 | [Skill de reglas de negocio](0006-skill/spec.md) | `implementada` | 2026-12-30 |

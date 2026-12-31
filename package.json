@@ -8,6 +8,7 @@
   "scripts": {
     "build": "tsc",
     "start": "node build/index.js",
+    "skill": "node scripts/instalar-skill.mjs",
     "test": "pnpm test:offline",
     "test:offline": "pnpm build && node --test tests/*.test.mjs",
     "test:e2e": "pnpm build && node --test tests/e2e/*.test.mjs",
